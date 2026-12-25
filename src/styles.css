@@ -343,3 +343,18 @@ button, .tab, .pill, .btn, .fchip, .appbar { -webkit-user-select: none; user-sel
 .layer-fab.on { background: var(--brand); border-color: var(--brand); }
 .fchip-all { --c: #1d2420; }
 @media (prefers-color-scheme: dark) { .fchip-all { --c: #e8ece9; } .fchip-all.on { color: #101412; } }
+
+/* Compare: stacked rows, no horizontal scroll */
+.cmp { --cols: 3; margin-top: 4px; }
+.cmp-head, .cmp-values { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 8px; }
+.cmp-head {
+  position: sticky; top: calc(48px + env(safe-area-inset-top, 0px)); z-index: 5;
+  background: var(--bg); padding: 8px 0 10px; border-bottom: 1px solid var(--line);
+}
+.cmp-school { display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 0.85rem; text-align: center; }
+.cmp-school img { width: 100%; height: 48px; object-fit: cover; border-radius: 10px; }
+.cmp-row { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.cmp-label { font-size: 0.75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 6px; }
+.cmp-cell { font-size: 0.85rem; text-align: center; overflow-wrap: anywhere; }
+.cmp-cell .mini-fit { text-align: left; }
+.cmp-cell .mini-fit li { font-size: 0.72rem; align-items: flex-start; }

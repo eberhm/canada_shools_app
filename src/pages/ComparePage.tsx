@@ -8,7 +8,7 @@ import { StatusDot } from '../components/Fit'
 import AppBar from '../components/AppBar'
 import { useLens } from '../lens'
 
-const yn = (v: boolean | null) => (v === null ? '?' : v ? '✓' : '✗')
+const yn = (v: boolean | null) => <StatusDot status={v === null ? 'unknown' : v ? 'yes' : 'no'} />
 
 export default function ComparePage() {
   const [params] = useSearchParams()
@@ -32,12 +32,20 @@ export default function ComparePage() {
           .map((k) => `⭐ ${KIDS[k].name}`)
           .join(', ') || '—',
     },
-    { label: 'To Sands / ND area', render: (s) => travelLabel(s, HUB) },
-    { label: 'Soccer PE / team', render: (s) => `${yn(s.soccer.pe)} / ${yn(s.soccer.team)}` },
-    { label: 'Basketball PE / boys’ team', render: (s) => `${yn(s.basketball.pe)} / ${yn(s.basketball.boysTeam)}` },
+    { label: 'Distance to the Sands / North Delta area', render: (s) => travelLabel(s, HUB) },
+    { label: 'Soccer in PE', render: (s) => yn(s.soccer.pe) },
+    { label: 'Soccer team', render: (s) => yn(s.soccer.team) },
+    { label: 'Basketball in PE', render: (s) => yn(s.basketball.pe) },
+    { label: 'Boys’ basketball team', render: (s) => yn(s.basketball.boysTeam) },
     { label: 'Economics', render: (s) => yn(s.business.economics) },
     { label: 'Entrepreneurship', render: (s) => yn(s.business.entrepreneurship) },
-    { label: 'International students', render: (s) => s.internationalProgram?.split('.')[0] ?? '?' },
+    {
+      label: 'International students',
+      render: (s) => {
+        const m = s.internationalProgram?.match(/about (\d+)/i)
+        return m ? `~${m[1]}` : s.internationalProgram ? 'Yes' : '?'
+      },
+    },
     { label: 'Academies', render: (s) => s.academies.join(', ') || '—' },
   ]
 
@@ -79,29 +87,27 @@ export default function ComparePage() {
             <p className="muted small">Tip: try Sands, North Delta and Seaquam.</p>
           </div>
         ) : (
-          <div className="compare-scroll">
-            <table className="compare">
-              <thead>
-                <tr>
-                  <th />
+          <div className="cmp" style={{ '--cols': list.length } as React.CSSProperties}>
+            <div className="cmp-head">
+              {list.map((s) => (
+                <Link key={s.id} to={`/schools/${s.id}`} className="cmp-school">
+                  {s.photoUrl && <img src={s.photoUrl} alt="" referrerPolicy="no-referrer" />}
+                  <span>{s.shortName}</span>
+                </Link>
+              ))}
+            </div>
+            {[...rows, fitRow('luca'), fitRow('lipe')].map((r) => (
+              <div key={r.label} className="cmp-row">
+                <div className="cmp-label">{r.label}</div>
+                <div className="cmp-values">
                   {list.map((s) => (
-                    <th key={s.id}>
-                      <Link to={`/schools/${s.id}`}>{s.shortName}</Link>
-                    </th>
+                    <div key={s.id} className="cmp-cell">
+                      {r.render(s)}
+                    </div>
                   ))}
-                </tr>
-              </thead>
-              <tbody>
-                {[...rows, fitRow('luca'), fitRow('lipe')].map((r) => (
-                  <tr key={r.label}>
-                    <th scope="row">{r.label}</th>
-                    {list.map((s) => (
-                      <td key={s.id}>{r.render(s)}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+                </div>
+              </div>
+            ))}
           </div>
         )}
       </div>
