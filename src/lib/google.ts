@@ -12,11 +12,18 @@ export function mapEmbedUrl(p: LatLng & { query?: string }, zoom = 16, satellite
 }
 
 /**
- * Opens Google Maps in tilted 3D satellite view over a spot.
- * @-params: altitude (a), field of view (y), heading (h), tilt (t). data=!3m1!1e3 = satellite.
+ * Opens Google Maps in tilted 3D satellite view looking AT a spot.
+ * In these URLs the @lat,lng is the camera position, not the target: with a tilt the camera
+ * looks ahead of where it stands. So we step the camera back from the target by
+ * altitude × tan(tilt), opposite to the heading, so the target lands in the middle of the view.
+ * @-params: altitude m (a), field of view (y), heading (h), tilt (t). data=!3m1!1e3 = satellite.
  */
-export function view3dUrl(p: LatLng, heading = 20): string {
-  return `https://www.google.com/maps/@${p.lat},${p.lng},300a,35y,${heading}h,60t/data=!3m1!1e3`
+export function view3dUrl(p: LatLng, heading = 20, tilt = 55, altitude = 350): string {
+  const back = altitude * Math.tan((tilt * Math.PI) / 180) // metres between camera and target, on the ground
+  const h = (heading * Math.PI) / 180
+  const lat = p.lat - (back * Math.cos(h)) / 111_320
+  const lng = p.lng - (back * Math.sin(h)) / (111_320 * Math.cos((p.lat * Math.PI) / 180))
+  return `https://www.google.com/maps/@${lat.toFixed(6)},${lng.toFixed(6)},${altitude}a,35y,${heading}h,${tilt}t/data=!3m1!1e3`
 }
 
 /** Opens the place in Google Maps (search by name+address gets reviews/photos). */
