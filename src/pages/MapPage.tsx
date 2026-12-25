@@ -73,6 +73,8 @@ export default function MapPage() {
       return n
     })
 
+  const allOn = showPicks && ALL_FILTERS.every((f) => filters.has(f))
+
   const kids = lens === 'both' ? (['luca', 'lipe'] as const) : ([lens] as const)
 
   return (
@@ -133,6 +135,17 @@ export default function MapPage() {
       </MapContainer>
 
       <div className="map-filters">
+        <button
+          className={`fchip fchip-all ${allOn ? 'on' : ''}`}
+          aria-pressed={allOn}
+          onClick={() => {
+            // Tapping "All" when everything is on goes back to just the schools.
+            setFilters(new Set(allOn ? ['school'] : ALL_FILTERS))
+            setShowPicks(!allOn)
+          }}
+        >
+          {allOn ? '✓ All' : 'Select all'}
+        </button>
         <button className={`fchip ${showPicks ? 'on' : ''}`} onClick={() => setShowPicks((v) => !v)}>
           ⭐ District picks
         </button>

@@ -341,3 +341,5 @@ button, .tab, .pill, .btn, .fchip, .appbar { -webkit-user-select: none; user-sel
 }
 .layer-fab { bottom: 68px; font-size: 1.15rem; }
 .layer-fab.on { background: var(--brand); border-color: var(--brand); }
+.fchip-all { --c: #1d2420; }
+@media (prefers-color-scheme: dark) { .fchip-all { --c: #e8ece9; } .fchip-all.on { color: #101412; } }
