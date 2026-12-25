@@ -19,16 +19,6 @@ export function view3dUrl(p: LatLng, heading = 20): string {
   return `https://www.google.com/maps/@${p.lat},${p.lng},300a,35y,${heading}h,60t/data=!3m1!1e3`
 }
 
-/** Unofficial iframe-embeddable Street View. May not load everywhere — always offer the link too. */
-export function streetViewEmbedUrl(p: LatLng): string {
-  return `https://www.google.com/maps?layer=c&cbll=${ll(p)}&cbp=11,0,0,0,0&output=svembed`
-}
-
-/** Opens Street View in the Google Maps app / site. */
-export function streetViewUrl(p: LatLng): string {
-  return `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${ll(p)}`
-}
-
 /** Opens the place in Google Maps (search by name+address gets reviews/photos). */
 export function placeUrl(query: string): string {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`

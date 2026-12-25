@@ -1,7 +1,7 @@
 import { CATEGORY_META, DISTRICT_PICKS, HUB, KIDS, areas, getSchool, places } from '../data'
 import type { PlaceCategory } from '../data/types'
 import { travelLabel } from '../lib/geo'
-import { placeUrl, streetViewUrl, view3dUrl } from '../lib/google'
+import { placeUrl, view3dUrl } from '../lib/google'
 import AppBar from '../components/AppBar'
 
 const ORDER: PlaceCategory[] = ['rec', 'sport', 'shops', 'transit', 'nature', 'landmark']
@@ -62,9 +62,6 @@ export default function AreaPage() {
                     </a>
                     <a href={view3dUrl(p)} target="_blank" rel="noreferrer">
                       3D view
-                    </a>
-                    <a href={streetViewUrl(p)} target="_blank" rel="noreferrer">
-                      Street View
                     </a>
                     {p.website && (
                       <a href={p.website} target="_blank" rel="noreferrer">
