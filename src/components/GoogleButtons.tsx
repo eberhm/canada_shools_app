@@ -1,5 +1,5 @@
 import type { LatLng } from '../lib/geo'
-import { directionsUrl, placeUrl, streetViewUrl, type TravelMode } from '../lib/google'
+import { directionsUrl, placeUrl, streetViewUrl, view3dUrl, type TravelMode } from '../lib/google'
 
 interface Props {
   point: LatLng
@@ -11,6 +11,9 @@ interface Props {
 export default function GoogleButtons({ point, query, compact, directionsTo = [] }: Props) {
   return (
     <div className={compact ? 'btn-row compact' : 'btn-row'}>
+      <a className="btn" href={view3dUrl(point)} target="_blank" rel="noreferrer">
+        🛰️ 3D view
+      </a>
       <a className="btn" href={streetViewUrl(point)} target="_blank" rel="noreferrer">
         👀 Street View
       </a>

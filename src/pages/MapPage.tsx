@@ -54,6 +54,7 @@ function FitSchools() {
 export default function MapPage() {
   const [filters, setFilters] = useState<Set<Filter>>(() => new Set(['school', 'rec', 'sport', 'transit']))
   const [showPicks, setShowPicks] = useState(true)
+  const [satellite, setSatellite] = useState(false)
   const [selected, setSelected] = useState<Selected>(null)
   const { lens } = useLens()
 
@@ -77,11 +78,28 @@ export default function MapPage() {
   return (
     <div className="map-page">
       <MapContainer bounds={bounds} boundsOptions={{ padding: [40, 40] }} className="map" zoomControl={false}>
-        <TileLayer
-          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-          maxZoom={19}
-        />
+        {satellite ? (
+          <>
+            <TileLayer
+              key="sat"
+              url="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+              attribution="Imagery &copy; Esri"
+              maxZoom={19}
+            />
+            <TileLayer
+              key="sat-labels"
+              url="https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}"
+              maxZoom={19}
+            />
+          </>
+        ) : (
+          <TileLayer
+            key="osm"
+            url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+            attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            maxZoom={19}
+          />
+        )}
         <FitSchools />
         {showPicks && (
           <Polyline
@@ -140,6 +158,14 @@ export default function MapPage() {
           </span>
         </div>
       )}
+
+      <button
+        className={`map-fab layer-fab ${satellite ? 'on' : ''}`}
+        onClick={() => setSatellite((v) => !v)}
+        aria-label={satellite ? 'Show street map' : 'Show satellite'}
+      >
+        {satellite ? '🗺️' : '🛰️'}
+      </button>
 
       <BottomSheet open={!!selected} onClose={() => setSelected(null)}>
         {selected?.kind === 'school' && (

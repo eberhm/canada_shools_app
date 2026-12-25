@@ -335,7 +335,9 @@ button, .tab, .pill, .btn, .fchip, .appbar { -webkit-user-select: none; user-sel
 .empty-icon { font-size: 3rem; }
 
 .walk-card {
-  position: absolute; left: 12px; bottom: 16px; z-index: 500; display: flex; flex-direction: column; gap: 2px;
+  position: absolute; left: 12px; bottom: 30px; z-index: 500; display: flex; flex-direction: column; gap: 2px;
   padding: 10px 14px; border-radius: 14px; background: var(--card); box-shadow: 0 4px 14px rgb(0 0 0 / 0.2);
   font-size: 0.88rem; max-width: calc(100% - 80px);
 }
+.layer-fab { bottom: 68px; font-size: 1.15rem; }
+.layer-fab.on { background: var(--brand); border-color: var(--brand); }

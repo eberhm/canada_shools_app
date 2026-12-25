@@ -4,7 +4,7 @@ import { CATEGORY_META, DATA_AS_OF, DISTRICT_PICKS, HUB, KIDS, districtPickFor, 
 import type { Kid } from '../data/types'
 import { FitList } from '../components/Fit'
 import GoogleButtons from '../components/GoogleButtons'
-import { DOWNTOWN_VANCOUVER, mapEmbedUrl, streetViewEmbedUrl, streetViewUrl } from '../lib/google'
+import { DOWNTOWN_VANCOUVER, mapEmbedUrl, streetViewEmbedUrl, view3dUrl } from '../lib/google'
 import { distanceKm, formatKm, travelLabel } from '../lib/geo'
 import { sizeBand } from '../lib/fit'
 import { useLens } from '../lens'
@@ -42,7 +42,7 @@ export default function SchoolPage() {
   const { id = '' } = useParams()
   const s = getSchool(id)
   const { lens, compare, toggleCompare } = useLens()
-  const [showSV, setShowSV] = useState(false)
+  const [view, setView] = useState<'map' | 'sat' | 'sv'>('sat')
 
   if (!s) {
     return (
@@ -92,8 +92,8 @@ export default function SchoolPage() {
             🌐 Website
           </a>
         )}
-        <a className="btn" href={streetViewUrl(s)} target="_blank" rel="noreferrer">
-          👀 Street View
+        <a className="btn" href={view3dUrl(s)} target="_blank" rel="noreferrer">
+          🛰️ 3D view
         </a>
       </div>
 
@@ -203,21 +203,30 @@ export default function SchoolPage() {
       <section className="card">
         <h2>📍 Location</h2>
         <div className="embed">
-          {showSV ? (
-            <iframe title="Street View" src={streetViewEmbedUrl(s)} loading="lazy" allowFullScreen />
+          {view === 'sv' ? (
+            <iframe key="sv" title="Street View" src={streetViewEmbedUrl(s)} loading="lazy" allowFullScreen />
           ) : (
-            <iframe title={`Map of ${s.name}`} src={mapEmbedUrl({ ...s, query })} loading="lazy" allowFullScreen />
+            <iframe
+              key={view}
+              title={`Map of ${s.name}`}
+              src={mapEmbedUrl({ ...s, query }, view === 'sat' ? 16 : 15, view === 'sat')}
+              loading="lazy"
+              allowFullScreen
+            />
           )}
         </div>
         <div className="segmented small-seg">
-          <button aria-selected={!showSV} onClick={() => setShowSV(false)}>
+          <button aria-selected={view === 'sat'} onClick={() => setView('sat')}>
+            Satellite
+          </button>
+          <button aria-selected={view === 'map'} onClick={() => setView('map')}>
             Map
           </button>
-          <button aria-selected={showSV} onClick={() => setShowSV(true)}>
+          <button aria-selected={view === 'sv'} onClick={() => setView('sv')}>
             Street View
           </button>
         </div>
-        <p className="muted small">If Street View is blank here, tap the Street View button below.</p>
+        <p className="muted small">For the tilted 3D view, tap 🛰️ 3D view. It opens Google Maps.</p>
         <GoogleButtons
           point={s}
           query={query}
