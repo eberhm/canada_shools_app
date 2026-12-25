@@ -1,0 +1,409 @@
+{
+  "places": [
+    {
+      "id": "north-delta-recreation-centre",
+      "name": "North Delta Recreation Centre",
+      "category": "rec",
+      "lat": 49.156592,
+      "lng": -122.906546,
+      "address": "11415 84 Avenue, Delta, BC V4C 2L9",
+      "why": "A few minutes' walk from both schools: gyms for drop-in basketball, a weight room, an ice arena, and the North Delta Social Heart Plaza next door.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/north-delta-recreation-centre",
+      "source": "https://www.openstreetmap.org/relation/14054166"
+    },
+    {
+      "id": "sungod-recreation-centre",
+      "name": "Sungod Recreation Centre",
+      "category": "rec",
+      "lat": 49.145307,
+      "lng": -122.915116,
+      "address": "7815 112 Street, Delta, BC V4C 4V9",
+      "why": "North Delta's main indoor pool complex (pools, sauna, steam room), plus an ice arena, a gym and a full weight room, about 10 minutes' walk south of the schools.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/sungod-recreation-centre",
+      "source": "https://www.openstreetmap.org/way/24800921"
+    },
+    {
+      "id": "planet-ice-delta",
+      "name": "Planet Ice Delta",
+      "category": "rec",
+      "lat": 49.148541,
+      "lng": -122.936273,
+      "address": "10388 Nordel Court, Delta, BC",
+      "why": "Ice rink on the west edge of North Delta; its parking lot is also the access point for the Delta Nature Reserve boardwalk.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/way/87227623"
+    },
+    {
+      "id": "ladner-leisure-centre",
+      "name": "Ladner Leisure Centre",
+      "category": "rec",
+      "lat": 49.086329,
+      "lng": -123.058385,
+      "address": "4600 Clarence Taylor Crescent, Delta, BC V4K 3X3",
+      "why": "Ladner's big rec centre: pools with an aquatic climbing wall, an ice arena, a weight room and an outdoor multi-sport court.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/ladner-leisure-centre",
+      "source": "https://www.openstreetmap.org/way/61758741"
+    },
+    {
+      "id": "south-delta-recreation-centre",
+      "name": "South Delta Recreation Centre",
+      "category": "rec",
+      "lat": 49.035552,
+      "lng": -123.066474,
+      "address": "1720 56 Street, Delta, BC V4L 2B1",
+      "why": "Tsawwassen's rec centre, with an 8,800 sq ft gym that has basketball courts for drop-in and registered programs, plus an arena.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/south-delta-recreation-centre",
+      "source": "https://www.openstreetmap.org/way/185499670"
+    },
+    {
+      "id": "mackie-park",
+      "name": "Mackie Park (fields next to Sands Secondary)",
+      "category": "sport",
+      "lat": 49.150904,
+      "lng": -122.919675,
+      "address": "10900 82 Ave, Delta, BC V4C 2B3",
+      "why": "Right next to Sands Secondary, with sports fields (OSM maps a lit artificial-turf soccer pitch) and trails, so it's the obvious after-school kickabout spot.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/mackie-park",
+      "source": "https://www.openstreetmap.org/way/24801050"
+    },
+    {
+      "id": "gray-elementary-basketball-courts",
+      "name": "Outdoor basketball courts at Gray Elementary (by Mackie Park)",
+      "category": "sport",
+      "lat": 49.149477,
+      "lng": -122.92077,
+      "address": null,
+      "why": "Outdoor asphalt basketball courts (as mapped in OSM) a short walk from Sands Secondary, for pickup games.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/way/820261593"
+    },
+    {
+      "id": "north-delta-community-park",
+      "name": "North Delta Community Park (Dennis Elsom turf field)",
+      "category": "sport",
+      "lat": 49.158713,
+      "lng": -122.91028,
+      "address": "11311 84 Ave, Delta, BC",
+      "why": "Has the Dennis Elsom multi-sport synthetic turf field (lit, per OSM), plus a skate park and tennis courts, right beside the North Delta Recreation Centre.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/north-delta-community-park",
+      "source": "https://www.openstreetmap.org/way/120769955"
+    },
+    {
+      "id": "richardson-elementary-basketball-courts",
+      "name": "Outdoor basketball courts at Richardson Elementary (84 Ave)",
+      "category": "sport",
+      "lat": 49.155417,
+      "lng": -122.908495,
+      "address": null,
+      "why": "Outdoor basketball courts (as mapped in OSM) a block from North Delta Secondary and the rec centre.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/way/820305066"
+    },
+    {
+      "id": "chalmers-park",
+      "name": "Chalmers Park",
+      "category": "sport",
+      "lat": 49.142123,
+      "lng": -122.908941,
+      "address": "11400 76a Ave, Delta, BC V4C 5H5",
+      "why": "A North Delta park with sport courts, sports fields, and tennis and pickleball courts, near Sungod Recreation Centre.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/chalmers-park",
+      "source": "https://www.openstreetmap.org/way/936573564"
+    },
+    {
+      "id": "holly-park-ladner",
+      "name": "Holly Park synthetic field (South Delta United)",
+      "category": "sport",
+      "lat": 49.088444,
+      "lng": -123.05238,
+      "address": "4681 62 St, Delta, BC V4K 3L8",
+      "why": "Lit artificial-turf field in Ladner that South Delta United Soccer Club lists as one of its home fields; the club has U5-U18 teams.",
+      "website": "https://www.southdeltaunited.com",
+      "source": "https://www.southdeltaunited.com/our-fields"
+    },
+    {
+      "id": "dugald-morrison-park",
+      "name": "Dugald Morrison Park turf field (South Delta United)",
+      "category": "sport",
+      "lat": 49.08364,
+      "lng": -123.064384,
+      "address": "5755 Mountain View Blvd, Delta, BC V4K 3E1",
+      "why": "Another South Delta United field, a lit artificial-turf pitch (per OSM) near Ladner Exchange and the leisure centre.",
+      "website": "https://www.southdeltaunited.com",
+      "source": "https://www.southdeltaunited.com/our-fields"
+    },
+    {
+      "id": "scottsdale-centre",
+      "name": "Scottsdale Centre",
+      "category": "shops",
+      "lat": 49.131963,
+      "lng": -122.892625,
+      "address": "7031 120 Street, Delta, BC V4E 2A9",
+      "why": "Delta's largest enclosed mall (40+ shops, Save-On-Foods, a food court), next to Scottsdale Exchange.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/way/121570780"
+    },
+    {
+      "id": "nordel-crossing",
+      "name": "Nordel Crossing Shopping Centre",
+      "category": "shops",
+      "lat": 49.161161,
+      "lng": -122.887837,
+      "address": "Nordel Way at 120 Street, Surrey, BC",
+      "why": "Big-box shopping centre just across Scott Road (in Surrey) from North Delta, easy to reach from the schools.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/way/448910991"
+    },
+    {
+      "id": "tsawwassen-mills",
+      "name": "Tsawwassen Mills",
+      "category": "shops",
+      "lat": 49.037619,
+      "lng": -123.08663,
+      "address": "5000 Canoe Pass Way, Tsawwassen, BC",
+      "why": "Large outlet mall (opened 2016) on Tsawwassen First Nation land with brand outlets and restaurants, a classic weekend trip.",
+      "website": "https://www.tsawwassenmills.com",
+      "source": "https://www.openstreetmap.org/way/445117381"
+    },
+    {
+      "id": "ladner-village",
+      "name": "Ladner Village (historic centre)",
+      "category": "shops",
+      "lat": 49.09006,
+      "lng": -123.082003,
+      "address": null,
+      "why": "Walkable heritage core with independent shops, cafés and restaurants, the Delta Museum, and a summer village market (coordinates are OSM's Ladner centre node).",
+      "website": null,
+      "source": "https://en.wikipedia.org/wiki/Ladner,_British_Columbia"
+    },
+    {
+      "id": "tsawwassen-town-centre-mall",
+      "name": "Tsawwassen Town Centre Mall",
+      "category": "shops",
+      "lat": 49.026047,
+      "lng": -123.070158,
+      "address": null,
+      "why": "Tsawwassen's everyday shopping centre, near South Delta Recreation Centre.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/way/24588690"
+    },
+    {
+      "id": "scott-road-station",
+      "name": "Scott Road SkyTrain Station",
+      "category": "transit",
+      "lat": 49.204434,
+      "lng": -122.874127,
+      "address": "12515 110 Avenue, Surrey, BC",
+      "why": "The Expo Line station for North Delta: R6 RapidBus, 319, 312 and 640 buses connect here for trains straight to downtown Vancouver.",
+      "website": "https://www.translink.ca/schedules-and-maps/skytrain",
+      "source": "https://www.openstreetmap.org/node/5324453350"
+    },
+    {
+      "id": "scottsdale-exchange",
+      "name": "Scottsdale Exchange",
+      "category": "transit",
+      "lat": 49.137534,
+      "lng": -122.888212,
+      "address": "7414 120 Street, Surrey, BC",
+      "why": "North Delta's bus hub, with the 312 and 319 to Scott Road Station, the 310 to Ladner and the 301 to Richmond.",
+      "website": null,
+      "source": "https://en.wikipedia.org/wiki/Scottsdale_Exchange"
+    },
+    {
+      "id": "ladner-exchange",
+      "name": "Ladner Exchange",
+      "category": "transit",
+      "lat": 49.087627,
+      "lng": -123.062257,
+      "address": "4645 Harvest Drive, Delta, BC",
+      "why": "Ladner's bus hub: the 601/620 to Bridgeport (Canada Line), the 640 to Scott Road Station and the 620 to the ferry.",
+      "website": null,
+      "source": "https://en.wikipedia.org/wiki/Ladner_Exchange"
+    },
+    {
+      "id": "bridgeport-station",
+      "name": "Bridgeport Station (Canada Line)",
+      "category": "transit",
+      "lat": 49.195606,
+      "lng": -123.125937,
+      "address": null,
+      "why": "Transfer point from Ladner/Tsawwassen buses (601, 620) to the Canada Line, about 18 minutes to downtown Vancouver.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/node/3956055739"
+    },
+    {
+      "id": "tsawwassen-ferry-terminal",
+      "name": "Tsawwassen Ferry Terminal",
+      "category": "transit",
+      "lat": 49.007939,
+      "lng": -123.129091,
+      "address": "1 Ferry Causeway, Delta, BC",
+      "why": "BC Ferries terminal for Victoria (Swartz Bay), Nanaimo (Duke Point) and the Gulf Islands, reachable on bus 620.",
+      "website": "https://www.bcferries.com",
+      "source": "https://www.openstreetmap.org/way/515296862"
+    },
+    {
+      "id": "watershed-park",
+      "name": "Watershed Park",
+      "category": "nature",
+      "lat": 49.111995,
+      "lng": -122.90168,
+      "address": "11600 Kittson Pkwy, Delta, BC V4E 1C5",
+      "why": "Delta's largest park, with 11 km of gravel trails for biking and running and a lookout over Mud Bay.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/watershed-park",
+      "source": "https://www.openstreetmap.org/way/1552698508"
+    },
+    {
+      "id": "delta-nature-reserve",
+      "name": "Delta Nature Reserve (Burns Bog boardwalk)",
+      "category": "nature",
+      "lat": 49.143622,
+      "lng": -122.928945,
+      "address": null,
+      "why": "Boardwalk into Burns Bog, a huge raised peat bog. Note: Metro Vancouver scheduled it to close from Jan 2026 for a boardwalk rebuild and reopen in Winter 2027.",
+      "website": "https://metrovancouver.org/services/regional-parks/park/delta-nature-reserve",
+      "source": "https://www.openstreetmap.org/way/480503880"
+    },
+    {
+      "id": "boundary-bay-regional-park",
+      "name": "Boundary Bay Regional Park",
+      "category": "nature",
+      "lat": 49.063209,
+      "lng": -123.012152,
+      "address": null,
+      "why": "Big regional park on the bay, with the 17 km Dyke Trail for cycling and flat walking trails.",
+      "website": "https://metrovancouver.org/services/regional-parks/park/boundary-bay-regional-park",
+      "source": "https://www.openstreetmap.org/way/411832527"
+    },
+    {
+      "id": "centennial-beach",
+      "name": "Centennial Beach",
+      "category": "nature",
+      "lat": 49.018721,
+      "lng": -123.041265,
+      "address": null,
+      "why": "Sandy beach in Boundary Bay Regional Park with a seasonal concession, the best beach day in Delta.",
+      "website": "https://metrovancouver.org/services/regional-parks/park/boundary-bay-regional-park",
+      "source": "https://www.openstreetmap.org/relation/20270447"
+    },
+    {
+      "id": "annieville-lions-park",
+      "name": "Annieville Lions Park",
+      "category": "nature",
+      "lat": 49.16944,
+      "lng": -122.909926,
+      "address": "9150 112 St, Delta, BC",
+      "why": "North Delta park with sports fields, tennis courts, trails and a summer water park.",
+      "website": "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/annieville-lions-park",
+      "source": "https://www.openstreetmap.org/way/24943214"
+    },
+    {
+      "id": "george-mackie-library",
+      "name": "George Mackie Library",
+      "category": "landmark",
+      "lat": 49.156364,
+      "lng": -122.911847,
+      "address": "8440 112th Street, Delta, BC V4C 4W9",
+      "why": "Local library (Fraser Valley Regional Library) with Wi-Fi, quiet study zones, bookable pods and a teens' space, close to both schools.",
+      "website": "https://www.fvrl.bc.ca/locations/george-mackie-library",
+      "source": "https://www.openstreetmap.org/way/120769939"
+    },
+    {
+      "id": "delta-hospital",
+      "name": "Delta Hospital",
+      "category": "landmark",
+      "lat": 49.086284,
+      "lng": -123.062008,
+      "address": "5800 Mountain View Boulevard, Delta, BC",
+      "why": "Delta's hospital (Fraser Health) in Ladner, next to Ladner Exchange.",
+      "website": "https://www.fraserhealth.ca/Service-Directory/Locations/Delta/delta-hospital",
+      "source": "https://www.openstreetmap.org/way/902491360"
+    },
+    {
+      "id": "yvr-airport",
+      "name": "Vancouver International Airport (YVR)",
+      "category": "landmark",
+      "lat": 49.192834,
+      "lng": -123.182909,
+      "address": "3211 Grant McConachie Way, Richmond, BC",
+      "why": "The airport they'll fly into, on the Canada Line in Richmond.",
+      "website": "https://www.yvr.ca",
+      "source": "https://www.openstreetmap.org/relation/11680231"
+    },
+    {
+      "id": "downtown-vancouver-waterfront",
+      "name": "Downtown Vancouver (Waterfront Station)",
+      "category": "landmark",
+      "lat": 49.285692,
+      "lng": -123.111674,
+      "address": "West Cordova Street, Vancouver, BC",
+      "why": "Reference point for downtown Vancouver; the Expo and Canada Lines both end here.",
+      "website": null,
+      "source": "https://www.openstreetmap.org/way/78393326"
+    }
+  ],
+  "areas": [
+    {
+      "id": "north-delta",
+      "name": "North Delta",
+      "summary": "North Delta is Delta's biggest community (about 60,800 people in 2021): a largely middle-class, very multicultural suburb bordering Surrey along Scott Road (120 St). Daily life centres on 84 Ave and 112 St, where both schools, the North Delta Recreation Centre, the library and several turf fields and courts are all within walking distance. Shopping is along Scott Road (Scottsdale Centre, Nordel Crossing), and Watershed Park and Burns Bog are the big green spaces.",
+      "toVancouver": "Take a bus (R6/319 along Scott Road, or 312 from Scottsdale Exchange) to Scott Road SkyTrain Station, then the Expo Line to downtown. Rome2Rio estimates about 47 min from North Delta to Granville Station (640 bus + Expo Line); plan on roughly 45-60 min door to door, depending on connections.",
+      "highlights": [
+        "Both schools are a short walk from North Delta Rec Centre (gyms, weight room, arena) and Sungod (pools)",
+        "Lit turf soccer fields at Mackie Park and North Delta Community Park, plus outdoor basketball courts nearby",
+        "North Delta FC is the local community soccer club, formed in 2020 by merging North Delta Soccer Club and SurDel Girls Soccer Club (official website not confirmed)",
+        "Scottsdale Centre and Nordel Crossing for shopping",
+        "Watershed Park trails; the Delta Nature Reserve boardwalk is scheduled to reopen in Winter 2027"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/North_Delta,_British_Columbia",
+        "https://www.rome2rio.com/s/North-Delta/Vancouver",
+        "https://en.wikipedia.org/wiki/Scott_Road_station",
+        "https://en.wikipedia.org/wiki/Scottsdale_Exchange",
+        "https://cloud.rampinteractive.com/saskatchewansoccer/files/1.%20About%20SSA%20Drop%20Down/5.%20Employment%20Opportunities/NDFC%20Executive%20Director_Job%20Posting_April30.pdf",
+        "https://metrovancouver.org/services/regional-parks/delta-nature-reserve-boardwalk-replacement-project"
+      ]
+    },
+    {
+      "id": "ladner",
+      "name": "Ladner",
+      "summary": "Ladner is a small-town-feeling Delta community (about 22,000 people in 2016) that began as a fishing and farming village on the Fraser River. Its heritage Ladner Village has cafés, independent shops, the Delta Museum and a summer market. For a teen it's quieter than North Delta but has the Ladner Leisure Centre (pools with a climbing wall, arena) and turf fields used by South Delta United.",
+      "toVancouver": "Take bus 601 from Ladner Exchange to Bridgeport Station (about 22 min, every ~15 min), then the Canada Line to Vancouver City Centre (about 18 min). Rome2Rio estimates about 42 min in total.",
+      "highlights": [
+        "Ladner Leisure Centre: pools, aquatic climbing wall, arena and outdoor multi-sport court",
+        "South Delta United Soccer Club (formed 2016 from the Ladner and Tsawwassen clubs, U5-U18): southdeltaunited.com",
+        "South Delta Basketball Association: youth basketball for grades 2-12 in Ladner and Tsawwassen gyms (southdeltabasketball.teamsnapsites.com)",
+        "Ladner Village cafés and the May Days festival",
+        "Westham Island farms and bird sanctuary"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ladner,_British_Columbia",
+        "https://www.rome2rio.com/s/Ladner/Vancouver",
+        "https://en.wikipedia.org/wiki/Ladner_Exchange",
+        "https://www.southdeltaunited.com",
+        "https://southdeltabasketball.teamsnapsites.com",
+        "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/ladner-leisure-centre"
+      ]
+    },
+    {
+      "id": "tsawwassen",
+      "name": "Tsawwassen",
+      "summary": "Tsawwassen is a mostly residential seaside suburb (about 21,600 people in 2016) on a peninsula at the Canada-US border, next to Point Roberts. It has beaches on Boundary Bay (Centennial Beach) and the Dyke Trail for biking, and Tsawwassen Mills outlet mall is on neighbouring Tsawwassen First Nation land. The BC Ferries terminal makes weekend trips to Victoria or Nanaimo easy.",
+      "toVancouver": "Take bus 620 to Bridgeport Station (about 32 min, roughly hourly), then the Canada Line to Vancouver City Centre (about 18 min). Rome2Rio estimates about 57 min in total; the more frequent 601 route takes about 1h10.",
+      "highlights": [
+        "Centennial Beach and Boundary Bay Regional Park",
+        "Tsawwassen Mills outlet mall",
+        "South Delta Recreation Centre gym with basketball courts",
+        "Tsawwassen Ferry Terminal for trips to Victoria, Nanaimo and the Gulf Islands",
+        "South Delta United soccer fields (e.g. Winskill Park, Brandrith Park)"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tsawwassen",
+        "https://www.rome2rio.com/s/Tsawwassen/Vancouver",
+        "https://metrovancouver.org/services/regional-parks/park/boundary-bay-regional-park",
+        "https://www.delta.ca/parks-recreation/parks-trails/park-and-amenity-search/south-delta-recreation-centre",
+        "https://www.southdeltaunited.com/our-fields"
+      ]
+    }
+  ]
+}
